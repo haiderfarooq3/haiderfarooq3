@@ -8,7 +8,7 @@ I build agentic AI systems that replace teams. Core engineer on [TryCook.ai](htt
 
 - **Portfolio:** [haiderfarooq.dev](https://haiderfarooq.dev)
 - **Blog:** [haiderfarooq.dev/blog](https://haiderfarooq.dev/blog) — notes on agentic AI, RAG, LLM cost engineering, and automation
-- **LinkedIn:** [in/haider-farooq-545792304](https://www.linkedin.com/in/haider-farooq-545792304/)
+- **LinkedIn:** [in/haiderfarooqdev](https://www.linkedin.com/in/haiderfarooqdev/)
 - **Email:** 1234haiderfarooq@gmail.com
 
 ### 🛠 What I work on
