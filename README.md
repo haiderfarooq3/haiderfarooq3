@@ -7,7 +7,7 @@ Developer in Lahore, Pakistan. B.Sc. Data Science, FAST-NUCES.
 
 ## Free skills for Claude Code
 
-AI agents I run write most of the code here, and I answer for the result. Each skill teaches Claude Code one style of video, drawn in code on your own computer with free tools.
+Each skill teaches Claude Code one style of video, drawn in code on your own computer with free tools.
 
 - [khan-explainer](https://github.com/haiderfarooq3/khan-explainer): a pen draws while a voice explains
 - [paper-reel](https://github.com/haiderfarooq3/paper-reel): tall explainer reels out of cut paper
